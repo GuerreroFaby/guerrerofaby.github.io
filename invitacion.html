@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="invitacionstyle.css">
+    <title>Invitación Especial</title>
+</head>
+<body>
+
+    <section class="profile">
+        <div class="profile-info">
+            <div class="carousel">
+                <button class="arrow left">←</button>
+                <div class="carousel-content">
+                    <div class="text-content">
+                        <h2>Ciclo Completo</h2>
+                        <p>Después de tanto esfuerzo, por fin llegó el día. Celebra conmigo el cierre de una etapa y el emocionante inicio de la siguiente.</p>
+                        <a href="#" class="read-more-btn" onclick="openDetails(event)">Read More</a>
+                    </div>
+                    <img src="https://i.pinimg.com/originals/e9/3a/7a/e93a7a46242ae2bc4f3506fd7e98047a.gif" alt="Imagen Carrusel" class="carousel-img">
+                </div>
+                <button class="arrow right">→</button>
+            </div>
+            <div class="carousel-indicators">
+                <span class="indicator active"></span>
+                <span class="indicator"></span>
+                <span class="indicator"></span>
+            </div>
+        </div>
+    </section>
+
+    <section class="cards">
+        <div class="detalles-titulo">
+            <h3>Detalles del Evento</h3>
+        </div>
+<div class="card-container">
+    <a href="#" class="card-link" onclick="openSpecificModal('modalDireccion')">
+        <div class="card">
+            <img src="https://i.pinimg.com/736x/7d/31/5f/7d315fd758aff3e99c80eed831a31f19.jpg" alt="Dirección">
+            <p>Dirección</p>
+        </div>
+    </a>
+    <a href="#" class="card-link" onclick="openSpecificModal('modalVestimenta')">
+        <div class="card">
+            <img src="https://i.pinimg.com/736x/2e/8d/bd/2e8dbdb5febe4204e74c38fc11c79108.jpg" alt="Vestimenta">
+            <p>Vestimenta</p>
+        </div>
+    </a>
+    <a href="#" class="card-link" onclick="openSpecificModal('modalFecha')">
+        <div class="card">
+            <img src="https://i.pinimg.com/736x/c0/50/60/c05060db828afe49f51634762860621f.jpg" alt="Fecha">
+            <p>Fecha y hora</p>
+        </div>
+    </a>
+    <a href="#" class="card-link" onclick="openSpecificModal('modalRecomendaciones')">
+        <div class="card">
+            <img src="https://i.pinimg.com/736x/34/49/88/344988ec1a12c19263bf2ab0965e0cdf.jpg" alt="Recomendaciones">
+            <p>Recomendaciones</p>
+        </div>
+    </a>
+</div>
+
+    </section>
+<section class="video-section">
+    <h3>Memories:</h3>
+	
+    <div class="video-gallery">
+	
+	
+		<div class="video-item">
+	<video controls preload="metadata">
+            <source src="trim.74B5451B-3664-4928-8B37-4EA56D8B7B86.MOV" type="video/mp4">
+        </video>
+    </div>
+	
+	
+	<div class="video-item">
+            <video controls preload="metadata">
+                <source src="trim.61C611B5-25CD-4C0A-8D82-3EE40830A929.MOV" type="video/mp4">
+            </video>
+        </div>
+		
+		<div class="video-item">
+            <video controls preload="metadata">
+                <source src="trim.24E76916-A855-43D2-A6F5-F64A09174E33.MOV" type="video/mp4">
+            </video>
+        </div>
+		
+				<div class="video-item">
+            <video controls preload="metadata">
+                <source src="trim.4005F44E-808C-48A1-B045-19B119868FA7.MOV" type="video/mp4">
+            </video>
+        </div>
+		
+				<div class="video-item">
+            <video controls preload="metadata">
+                <source src="trim.70426DB6-A346-4523-9A07-6B757087467A.MOV" type="video/mp4">
+            </video>
+        </div>
+		
+        <div class="video-item">
+            <img src="09A7300B-B888-4817-A700-BF0C1AD0F305.jpeg" alt="Momento especial" class="gallery-img">
+        </div>
+		
+	
+        <div class="video-item">
+            <img src="396EAC40-9EB6-4122-AE20-6A3C6BB3AED7.png" alt="Momento especial" class="gallery-img">
+        </div>
+		
+        <div class="video-item">
+            <img src="D0DEC394-DAB8-4AAB-823B-CE0509DF2FF4.jpeg" alt="Momento especial" class="gallery-img">
+        </div>
+		
+        <div class="video-item">
+            <img src="E74DEDE3-55BB-4B87-9370-E197B32CCFEF.jpeg" alt="Momento especial" class="gallery-img">
+        </div>
+
+        </div>
+        
+</section>
+
+    <footer>
+        <div class="footer-info">
+            <div class="footer-item">Gracias por acompañarme en esta aventura</div>
+            <div class="footer-item">Porfi no faltes :'(</div>
+            <div class="footer-item">#locura</div>
+        </div>
+    </footer>
+
+    <div id="modalSalinas" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeDetails()">×</span>
+            <h2> ¡Nos vamos a Salinas! </h2>
+            <p class="modal-intro">Doble celebración: Mi Graduación y mis 18 años.</p>
+            <div class="modal-details">
+                <div class="detail-box">
+                    <strong>Ubicación:</strong>
+                    <p>Salinas, barrio de los Matías</p>
+                </div>
+                <div class="detail-box">
+                    <strong>Gracias...</strong>
+                    <p> Entre exámenes y recreos formamos una familia que el tiempo no podrá separar. Gracias por ser parte de mi historia escolar; hoy celebramos el fin de una era para dar paso a la mejor de nuestras vidas.</p>
+                </div>
+</div>
+</div>
+    </div>
+<div id="modalDireccion" class="modal-overlay">
+    <div class="modal-content">
+        <span class="close-modal" onclick="closeSpecificModal('modalDireccion')">×</span>
+        <h2>Ubicación</h2>
+        <p>Salinas, barrio de los Matías</p>
+            <button class="btn-maps" onclick="window.open('https://maps.app.goo.gl/1pu9qye5fCFyg87EA')">Ver en Google Maps</button>
+        </div>
+</div>
+
+
+<div id="modalVestimenta" class="modal-overlay">
+    <div class="modal-content">
+        <span class="close-modal" onclick="closeSpecificModal('modalVestimenta')">×</span>
+        <h2>Código de Vestimenta</h2>
+        <p>¡Ropa cómoda y bonita para las fotos! No olvides traje de baño.</p>
+    </div>
+</div>
+
+
+<div id="modalFecha" class="modal-overlay">
+    <div class="modal-content">
+        <span class="close-modal" onclick="closeSpecificModal('modalFecha')">×</span>
+        <h2>Fecha y Hora</h2>
+        <p>Sábado 7 y domingo 8 de Marzo</p>
+		<p>Nosotros estaremos desde el 7 de marzo en la mañana, pueden venir a la hora que deseen (preferible no tan tarde) 
+		y quedarse hasta el 8 que es el día de la fiesta</p>
+    </div>
+</div>
+
+
+<div id="modalRecomendaciones" class="modal-overlay">
+    <div class="modal-content">
+        <span class="close-modal" onclick="closeSpecificModal('modalRecomendaciones')">×</span>
+        <h2>Recomendaciones</h2>
+        <p>En la noche puede hacer algo de calor, así que lleva ropa cómoda.</p>
+		<p>¡Pero igual no olvides tu abrigo!</p>
+    </div>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
